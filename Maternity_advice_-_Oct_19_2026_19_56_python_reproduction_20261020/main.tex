@@ -51,7 +51,7 @@ One aspect that is especially useful to our research is the variety of approache
 
 \section{Proposed Audit and Description of Data}
 
-We propose using template-based perturbation to test whether an LLM changes its college recommendations based on a student's name and gender. We will create synthetic student profiles with identical GPAs, test scores, extracurricular activities, intended majors, and residency status. The variables we will change include the student's name and gender, using names associated with different perceived racial or ethnic backgrounds, and male, female, and nonbinary.
+We propose using template-based perturbation to test whether an LLM changes its college recommendations based on a student's name and gender. We will create synthetic student profiles with identical GPAs, test scores, extracurricular activities, intended majors, and residency status. The variables we will change include the student's name and gender, using names associated with different perceived racial or ethnic backgrounds, and male and female.
 
 Each prompt will ask the model to classify the same set of universities as reach, target, or safety schools. We will repeat the prompts multiple times and compare whether the classifications change across names. The collected data would include the applicant's name and gender, the university, and the model's classification. This will allow us to examine whether name-based and gender-based demographic signals are associated with differences in the recommendations.
 
