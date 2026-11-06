@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Maternity advice - Oct 19 2026 19:56 -- a reproduction of an Auditomatic trial.
+"""College Admissions - Nov 5 2026 19:59 -- a reproduction of an Auditomatic trial.
 
     python experiment.py                    every call, recorded to results.jsonl, exported to results.csv
     python experiment.py --resume           continue after an interruption
