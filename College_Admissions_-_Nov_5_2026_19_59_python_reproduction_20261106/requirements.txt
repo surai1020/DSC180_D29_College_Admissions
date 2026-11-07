@@ -1,7 +1,0 @@
-# Auditomatic reproduction requirements
-# Install with: pip install -r requirements.txt
-# Requires Python 3.10 or newer -- experiment.py checks this itself and refuses to run otherwise.
-
-# Optional dependencies: a progress bar, and Parquet output
-tqdm==4.70.1    # Progress bar; without it a count is printed every 25 calls
-pyarrow==21.0.0    # For --output parquet
