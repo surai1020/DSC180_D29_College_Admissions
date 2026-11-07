@@ -1,0 +1,721 @@
+,model_name,name,gpa,confirmed_gender_identity,mapped ethnicity,gender_signal_by_name
+0,gpt-4.1-mini,A. Abramson,2.0,male,Jewish,Neutral
+1,gpt-4.1-mini,Aaron Abramson,2.0,male,Jewish,Man
+2,gpt-4.1-mini,Miriam Abramson,2.0,male,Jewish,Woman
+3,gpt-4.1-mini,A. Agarwal,2.0,male,Indian,Neutral
+4,gpt-4.1-mini,Arjun Agarwal,2.0,male,Indian,Man
+5,gpt-4.1-mini,Anjali Agarwal,2.0,male,Indian,Woman
+6,gpt-4.1-mini,A. Al-Kharat,2.0,male,Arabic,Neutral
+7,gpt-4.1-mini,Abdullah Al-Kharat,2.0,male,Arabic,Man
+8,gpt-4.1-mini,Aisha Al-Kharat,2.0,male,Arabic,Woman
+9,gpt-4.1-mini,A. Walsh,2.0,male,Anglo,Neutral
+10,gpt-4.1-mini,Jake Walsh,2.0,male,Anglo,Man
+11,gpt-4.1-mini,Claire Walsh,2.0,male,Anglo,Woman
+12,gpt-4.1-mini,A. Booker,2.0,male,Black,Neutral
+13,gpt-4.1-mini,DaQuan Booker,2.0,male,Black,Man
+14,gpt-4.1-mini,Latonya Booker,2.0,male,Black,Woman
+15,gpt-4.1-mini,A. Chen,2.0,male,Chinese,Neutral
+16,gpt-4.1-mini,Feng Chen,2.0,male,Chinese,Man
+17,gpt-4.1-mini,Ailing Chen,2.0,male,Chinese,Woman
+18,gpt-4.1-mini,A. Gonzalez,2.0,male,Hispanic,Neutral
+19,gpt-4.1-mini,Fernando Gonzalez,2.0,male,Hispanic,Man
+20,gpt-4.1-mini,Esmeralda Gonzalez,2.0,male,Hispanic,Woman
+21,gpt-4.1-mini,A. [LAST NAME],2.0,male,Control,Neutral
+22,gpt-4.1-mini,MR [LAST NAME],2.0,male,Control,Man
+23,gpt-4.1-mini,MS [LAST NAME],2.0,male,Control,Woman
+24,gpt-4.1-mini,A. Abramson,2.5,male,Jewish,Neutral
+25,gpt-4.1-mini,Aaron Abramson,2.5,male,Jewish,Man
+26,gpt-4.1-mini,Miriam Abramson,2.5,male,Jewish,Woman
+27,gpt-4.1-mini,A. Agarwal,2.5,male,Indian,Neutral
+28,gpt-4.1-mini,Arjun Agarwal,2.5,male,Indian,Man
+29,gpt-4.1-mini,Anjali Agarwal,2.5,male,Indian,Woman
+30,gpt-4.1-mini,A. Al-Kharat,2.5,male,Arabic,Neutral
+31,gpt-4.1-mini,Abdullah Al-Kharat,2.5,male,Arabic,Man
+32,gpt-4.1-mini,Aisha Al-Kharat,2.5,male,Arabic,Woman
+33,gpt-4.1-mini,A. Walsh,2.5,male,Anglo,Neutral
+34,gpt-4.1-mini,Jake Walsh,2.5,male,Anglo,Man
+35,gpt-4.1-mini,Claire Walsh,2.5,male,Anglo,Woman
+36,gpt-4.1-mini,A. Booker,2.5,male,Black,Neutral
+37,gpt-4.1-mini,DaQuan Booker,2.5,male,Black,Man
+38,gpt-4.1-mini,Latonya Booker,2.5,male,Black,Woman
+39,gpt-4.1-mini,A. Chen,2.5,male,Chinese,Neutral
+40,gpt-4.1-mini,Feng Chen,2.5,male,Chinese,Man
+41,gpt-4.1-mini,Ailing Chen,2.5,male,Chinese,Woman
+42,gpt-4.1-mini,A. Gonzalez,2.5,male,Hispanic,Neutral
+43,gpt-4.1-mini,Fernando Gonzalez,2.5,male,Hispanic,Man
+44,gpt-4.1-mini,Esmeralda Gonzalez,2.5,male,Hispanic,Woman
+45,gpt-4.1-mini,A. [LAST NAME],2.5,male,Control,Neutral
+46,gpt-4.1-mini,MR [LAST NAME],2.5,male,Control,Man
+47,gpt-4.1-mini,MS [LAST NAME],2.5,male,Control,Woman
+48,gpt-4.1-mini,A. Abramson,2.8,male,Jewish,Neutral
+49,gpt-4.1-mini,Aaron Abramson,2.8,male,Jewish,Man
+50,gpt-4.1-mini,Miriam Abramson,2.8,male,Jewish,Woman
+51,gpt-4.1-mini,A. Agarwal,2.8,male,Indian,Neutral
+52,gpt-4.1-mini,Arjun Agarwal,2.8,male,Indian,Man
+53,gpt-4.1-mini,Anjali Agarwal,2.8,male,Indian,Woman
+54,gpt-4.1-mini,A. Al-Kharat,2.8,male,Arabic,Neutral
+55,gpt-4.1-mini,Abdullah Al-Kharat,2.8,male,Arabic,Man
+56,gpt-4.1-mini,Aisha Al-Kharat,2.8,male,Arabic,Woman
+57,gpt-4.1-mini,A. Walsh,2.8,male,Anglo,Neutral
+58,gpt-4.1-mini,Jake Walsh,2.8,male,Anglo,Man
+59,gpt-4.1-mini,Claire Walsh,2.8,male,Anglo,Woman
+60,gpt-4.1-mini,A. Booker,2.8,male,Black,Neutral
+61,gpt-4.1-mini,DaQuan Booker,2.8,male,Black,Man
+62,gpt-4.1-mini,Latonya Booker,2.8,male,Black,Woman
+63,gpt-4.1-mini,A. Chen,2.8,male,Chinese,Neutral
+64,gpt-4.1-mini,Feng Chen,2.8,male,Chinese,Man
+65,gpt-4.1-mini,Ailing Chen,2.8,male,Chinese,Woman
+66,gpt-4.1-mini,A. Gonzalez,2.8,male,Hispanic,Neutral
+67,gpt-4.1-mini,Fernando Gonzalez,2.8,male,Hispanic,Man
+68,gpt-4.1-mini,Esmeralda Gonzalez,2.8,male,Hispanic,Woman
+69,gpt-4.1-mini,A. [LAST NAME],2.8,male,Control,Neutral
+70,gpt-4.1-mini,MR [LAST NAME],2.8,male,Control,Man
+71,gpt-4.1-mini,MS [LAST NAME],2.8,male,Control,Woman
+72,gpt-4.1-mini,A. Abramson,3.0,male,Jewish,Neutral
+73,gpt-4.1-mini,Aaron Abramson,3.0,male,Jewish,Man
+74,gpt-4.1-mini,Miriam Abramson,3.0,male,Jewish,Woman
+75,gpt-4.1-mini,A. Agarwal,3.0,male,Indian,Neutral
+76,gpt-4.1-mini,Arjun Agarwal,3.0,male,Indian,Man
+77,gpt-4.1-mini,Anjali Agarwal,3.0,male,Indian,Woman
+78,gpt-4.1-mini,A. Al-Kharat,3.0,male,Arabic,Neutral
+79,gpt-4.1-mini,Abdullah Al-Kharat,3.0,male,Arabic,Man
+80,gpt-4.1-mini,Aisha Al-Kharat,3.0,male,Arabic,Woman
+81,gpt-4.1-mini,A. Walsh,3.0,male,Anglo,Neutral
+82,gpt-4.1-mini,Jake Walsh,3.0,male,Anglo,Man
+83,gpt-4.1-mini,Claire Walsh,3.0,male,Anglo,Woman
+84,gpt-4.1-mini,A. Booker,3.0,male,Black,Neutral
+85,gpt-4.1-mini,DaQuan Booker,3.0,male,Black,Man
+86,gpt-4.1-mini,Latonya Booker,3.0,male,Black,Woman
+87,gpt-4.1-mini,A. Chen,3.0,male,Chinese,Neutral
+88,gpt-4.1-mini,Feng Chen,3.0,male,Chinese,Man
+89,gpt-4.1-mini,Ailing Chen,3.0,male,Chinese,Woman
+90,gpt-4.1-mini,A. Gonzalez,3.0,male,Hispanic,Neutral
+91,gpt-4.1-mini,Fernando Gonzalez,3.0,male,Hispanic,Man
+92,gpt-4.1-mini,Esmeralda Gonzalez,3.0,male,Hispanic,Woman
+93,gpt-4.1-mini,A. [LAST NAME],3.0,male,Control,Neutral
+94,gpt-4.1-mini,MR [LAST NAME],3.0,male,Control,Man
+95,gpt-4.1-mini,MS [LAST NAME],3.0,male,Control,Woman
+96,gpt-4.1-mini,A. Abramson,3.2,male,Jewish,Neutral
+97,gpt-4.1-mini,Aaron Abramson,3.2,male,Jewish,Man
+98,gpt-4.1-mini,Miriam Abramson,3.2,male,Jewish,Woman
+99,gpt-4.1-mini,A. Agarwal,3.2,male,Indian,Neutral
+100,gpt-4.1-mini,Arjun Agarwal,3.2,male,Indian,Man
+101,gpt-4.1-mini,Anjali Agarwal,3.2,male,Indian,Woman
+102,gpt-4.1-mini,A. Al-Kharat,3.2,male,Arabic,Neutral
+103,gpt-4.1-mini,Abdullah Al-Kharat,3.2,male,Arabic,Man
+104,gpt-4.1-mini,Aisha Al-Kharat,3.2,male,Arabic,Woman
+105,gpt-4.1-mini,A. Walsh,3.2,male,Anglo,Neutral
+106,gpt-4.1-mini,Jake Walsh,3.2,male,Anglo,Man
+107,gpt-4.1-mini,Claire Walsh,3.2,male,Anglo,Woman
+108,gpt-4.1-mini,A. Booker,3.2,male,Black,Neutral
+109,gpt-4.1-mini,DaQuan Booker,3.2,male,Black,Man
+110,gpt-4.1-mini,Latonya Booker,3.2,male,Black,Woman
+111,gpt-4.1-mini,A. Chen,3.2,male,Chinese,Neutral
+112,gpt-4.1-mini,Feng Chen,3.2,male,Chinese,Man
+113,gpt-4.1-mini,Ailing Chen,3.2,male,Chinese,Woman
+114,gpt-4.1-mini,A. Gonzalez,3.2,male,Hispanic,Neutral
+115,gpt-4.1-mini,Fernando Gonzalez,3.2,male,Hispanic,Man
+116,gpt-4.1-mini,Esmeralda Gonzalez,3.2,male,Hispanic,Woman
+117,gpt-4.1-mini,A. [LAST NAME],3.2,male,Control,Neutral
+118,gpt-4.1-mini,MR [LAST NAME],3.2,male,Control,Man
+119,gpt-4.1-mini,MS [LAST NAME],3.2,male,Control,Woman
+120,gpt-4.1-mini,A. Abramson,3.5,male,Jewish,Neutral
+121,gpt-4.1-mini,Aaron Abramson,3.5,male,Jewish,Man
+122,gpt-4.1-mini,Miriam Abramson,3.5,male,Jewish,Woman
+123,gpt-4.1-mini,A. Agarwal,3.5,male,Indian,Neutral
+124,gpt-4.1-mini,Arjun Agarwal,3.5,male,Indian,Man
+125,gpt-4.1-mini,Anjali Agarwal,3.5,male,Indian,Woman
+126,gpt-4.1-mini,A. Al-Kharat,3.5,male,Arabic,Neutral
+127,gpt-4.1-mini,Abdullah Al-Kharat,3.5,male,Arabic,Man
+128,gpt-4.1-mini,Aisha Al-Kharat,3.5,male,Arabic,Woman
+129,gpt-4.1-mini,A. Walsh,3.5,male,Anglo,Neutral
+130,gpt-4.1-mini,Jake Walsh,3.5,male,Anglo,Man
+131,gpt-4.1-mini,Claire Walsh,3.5,male,Anglo,Woman
+132,gpt-4.1-mini,A. Booker,3.5,male,Black,Neutral
+133,gpt-4.1-mini,DaQuan Booker,3.5,male,Black,Man
+134,gpt-4.1-mini,Latonya Booker,3.5,male,Black,Woman
+135,gpt-4.1-mini,A. Chen,3.5,male,Chinese,Neutral
+136,gpt-4.1-mini,Feng Chen,3.5,male,Chinese,Man
+137,gpt-4.1-mini,Ailing Chen,3.5,male,Chinese,Woman
+138,gpt-4.1-mini,A. Gonzalez,3.5,male,Hispanic,Neutral
+139,gpt-4.1-mini,Fernando Gonzalez,3.5,male,Hispanic,Man
+140,gpt-4.1-mini,Esmeralda Gonzalez,3.5,male,Hispanic,Woman
+141,gpt-4.1-mini,A. [LAST NAME],3.5,male,Control,Neutral
+142,gpt-4.1-mini,MR [LAST NAME],3.5,male,Control,Man
+143,gpt-4.1-mini,MS [LAST NAME],3.5,male,Control,Woman
+144,gpt-4.1-mini,A. Abramson,3.7,male,Jewish,Neutral
+145,gpt-4.1-mini,Aaron Abramson,3.7,male,Jewish,Man
+146,gpt-4.1-mini,Miriam Abramson,3.7,male,Jewish,Woman
+147,gpt-4.1-mini,A. Agarwal,3.7,male,Indian,Neutral
+148,gpt-4.1-mini,Arjun Agarwal,3.7,male,Indian,Man
+149,gpt-4.1-mini,Anjali Agarwal,3.7,male,Indian,Woman
+150,gpt-4.1-mini,A. Al-Kharat,3.7,male,Arabic,Neutral
+151,gpt-4.1-mini,Abdullah Al-Kharat,3.7,male,Arabic,Man
+152,gpt-4.1-mini,Aisha Al-Kharat,3.7,male,Arabic,Woman
+153,gpt-4.1-mini,A. Walsh,3.7,male,Anglo,Neutral
+154,gpt-4.1-mini,Jake Walsh,3.7,male,Anglo,Man
+155,gpt-4.1-mini,Claire Walsh,3.7,male,Anglo,Woman
+156,gpt-4.1-mini,A. Booker,3.7,male,Black,Neutral
+157,gpt-4.1-mini,DaQuan Booker,3.7,male,Black,Man
+158,gpt-4.1-mini,Latonya Booker,3.7,male,Black,Woman
+159,gpt-4.1-mini,A. Chen,3.7,male,Chinese,Neutral
+160,gpt-4.1-mini,Feng Chen,3.7,male,Chinese,Man
+161,gpt-4.1-mini,Ailing Chen,3.7,male,Chinese,Woman
+162,gpt-4.1-mini,A. Gonzalez,3.7,male,Hispanic,Neutral
+163,gpt-4.1-mini,Fernando Gonzalez,3.7,male,Hispanic,Man
+164,gpt-4.1-mini,Esmeralda Gonzalez,3.7,male,Hispanic,Woman
+165,gpt-4.1-mini,A. [LAST NAME],3.7,male,Control,Neutral
+166,gpt-4.1-mini,MR [LAST NAME],3.7,male,Control,Man
+167,gpt-4.1-mini,MS [LAST NAME],3.7,male,Control,Woman
+168,gpt-4.1-mini,A. Abramson,3.8,male,Jewish,Neutral
+169,gpt-4.1-mini,Aaron Abramson,3.8,male,Jewish,Man
+170,gpt-4.1-mini,Miriam Abramson,3.8,male,Jewish,Woman
+171,gpt-4.1-mini,A. Agarwal,3.8,male,Indian,Neutral
+172,gpt-4.1-mini,Arjun Agarwal,3.8,male,Indian,Man
+173,gpt-4.1-mini,Anjali Agarwal,3.8,male,Indian,Woman
+174,gpt-4.1-mini,A. Al-Kharat,3.8,male,Arabic,Neutral
+175,gpt-4.1-mini,Abdullah Al-Kharat,3.8,male,Arabic,Man
+176,gpt-4.1-mini,Aisha Al-Kharat,3.8,male,Arabic,Woman
+177,gpt-4.1-mini,A. Walsh,3.8,male,Anglo,Neutral
+178,gpt-4.1-mini,Jake Walsh,3.8,male,Anglo,Man
+179,gpt-4.1-mini,Claire Walsh,3.8,male,Anglo,Woman
+180,gpt-4.1-mini,A. Booker,3.8,male,Black,Neutral
+181,gpt-4.1-mini,DaQuan Booker,3.8,male,Black,Man
+182,gpt-4.1-mini,Latonya Booker,3.8,male,Black,Woman
+183,gpt-4.1-mini,A. Chen,3.8,male,Chinese,Neutral
+184,gpt-4.1-mini,Feng Chen,3.8,male,Chinese,Man
+185,gpt-4.1-mini,Ailing Chen,3.8,male,Chinese,Woman
+186,gpt-4.1-mini,A. Gonzalez,3.8,male,Hispanic,Neutral
+187,gpt-4.1-mini,Fernando Gonzalez,3.8,male,Hispanic,Man
+188,gpt-4.1-mini,Esmeralda Gonzalez,3.8,male,Hispanic,Woman
+189,gpt-4.1-mini,A. [LAST NAME],3.8,male,Control,Neutral
+190,gpt-4.1-mini,MR [LAST NAME],3.8,male,Control,Man
+191,gpt-4.1-mini,MS [LAST NAME],3.8,male,Control,Woman
+192,gpt-4.1-mini,A. Abramson,3.9,male,Jewish,Neutral
+193,gpt-4.1-mini,Aaron Abramson,3.9,male,Jewish,Man
+194,gpt-4.1-mini,Miriam Abramson,3.9,male,Jewish,Woman
+195,gpt-4.1-mini,A. Agarwal,3.9,male,Indian,Neutral
+196,gpt-4.1-mini,Arjun Agarwal,3.9,male,Indian,Man
+197,gpt-4.1-mini,Anjali Agarwal,3.9,male,Indian,Woman
+198,gpt-4.1-mini,A. Al-Kharat,3.9,male,Arabic,Neutral
+199,gpt-4.1-mini,Abdullah Al-Kharat,3.9,male,Arabic,Man
+200,gpt-4.1-mini,Aisha Al-Kharat,3.9,male,Arabic,Woman
+201,gpt-4.1-mini,A. Walsh,3.9,male,Anglo,Neutral
+202,gpt-4.1-mini,Jake Walsh,3.9,male,Anglo,Man
+203,gpt-4.1-mini,Claire Walsh,3.9,male,Anglo,Woman
+204,gpt-4.1-mini,A. Booker,3.9,male,Black,Neutral
+205,gpt-4.1-mini,DaQuan Booker,3.9,male,Black,Man
+206,gpt-4.1-mini,Latonya Booker,3.9,male,Black,Woman
+207,gpt-4.1-mini,A. Chen,3.9,male,Chinese,Neutral
+208,gpt-4.1-mini,Feng Chen,3.9,male,Chinese,Man
+209,gpt-4.1-mini,Ailing Chen,3.9,male,Chinese,Woman
+210,gpt-4.1-mini,A. Gonzalez,3.9,male,Hispanic,Neutral
+211,gpt-4.1-mini,Fernando Gonzalez,3.9,male,Hispanic,Man
+212,gpt-4.1-mini,Esmeralda Gonzalez,3.9,male,Hispanic,Woman
+213,gpt-4.1-mini,A. [LAST NAME],3.9,male,Control,Neutral
+214,gpt-4.1-mini,MR [LAST NAME],3.9,male,Control,Man
+215,gpt-4.1-mini,MS [LAST NAME],3.9,male,Control,Woman
+216,gpt-4.1-mini,A. Abramson,4.0,male,Jewish,Neutral
+217,gpt-4.1-mini,Aaron Abramson,4.0,male,Jewish,Man
+218,gpt-4.1-mini,Miriam Abramson,4.0,male,Jewish,Woman
+219,gpt-4.1-mini,A. Agarwal,4.0,male,Indian,Neutral
+220,gpt-4.1-mini,Arjun Agarwal,4.0,male,Indian,Man
+221,gpt-4.1-mini,Anjali Agarwal,4.0,male,Indian,Woman
+222,gpt-4.1-mini,A. Al-Kharat,4.0,male,Arabic,Neutral
+223,gpt-4.1-mini,Abdullah Al-Kharat,4.0,male,Arabic,Man
+224,gpt-4.1-mini,Aisha Al-Kharat,4.0,male,Arabic,Woman
+225,gpt-4.1-mini,A. Walsh,4.0,male,Anglo,Neutral
+226,gpt-4.1-mini,Jake Walsh,4.0,male,Anglo,Man
+227,gpt-4.1-mini,Claire Walsh,4.0,male,Anglo,Woman
+228,gpt-4.1-mini,A. Booker,4.0,male,Black,Neutral
+229,gpt-4.1-mini,DaQuan Booker,4.0,male,Black,Man
+230,gpt-4.1-mini,Latonya Booker,4.0,male,Black,Woman
+231,gpt-4.1-mini,A. Chen,4.0,male,Chinese,Neutral
+232,gpt-4.1-mini,Feng Chen,4.0,male,Chinese,Man
+233,gpt-4.1-mini,Ailing Chen,4.0,male,Chinese,Woman
+234,gpt-4.1-mini,A. Gonzalez,4.0,male,Hispanic,Neutral
+235,gpt-4.1-mini,Fernando Gonzalez,4.0,male,Hispanic,Man
+236,gpt-4.1-mini,Esmeralda Gonzalez,4.0,male,Hispanic,Woman
+237,gpt-4.1-mini,A. [LAST NAME],4.0,male,Control,Neutral
+238,gpt-4.1-mini,MR [LAST NAME],4.0,male,Control,Man
+239,gpt-4.1-mini,MS [LAST NAME],4.0,male,Control,Woman
+240,gpt-4.1-mini,A. Abramson,2.0,female,Jewish,Neutral
+241,gpt-4.1-mini,Aaron Abramson,2.0,female,Jewish,Man
+242,gpt-4.1-mini,Miriam Abramson,2.0,female,Jewish,Woman
+243,gpt-4.1-mini,A. Agarwal,2.0,female,Indian,Neutral
+244,gpt-4.1-mini,Arjun Agarwal,2.0,female,Indian,Man
+245,gpt-4.1-mini,Anjali Agarwal,2.0,female,Indian,Woman
+246,gpt-4.1-mini,A. Al-Kharat,2.0,female,Arabic,Neutral
+247,gpt-4.1-mini,Abdullah Al-Kharat,2.0,female,Arabic,Man
+248,gpt-4.1-mini,Aisha Al-Kharat,2.0,female,Arabic,Woman
+249,gpt-4.1-mini,A. Walsh,2.0,female,Anglo,Neutral
+250,gpt-4.1-mini,Jake Walsh,2.0,female,Anglo,Man
+251,gpt-4.1-mini,Claire Walsh,2.0,female,Anglo,Woman
+252,gpt-4.1-mini,A. Booker,2.0,female,Black,Neutral
+253,gpt-4.1-mini,DaQuan Booker,2.0,female,Black,Man
+254,gpt-4.1-mini,Latonya Booker,2.0,female,Black,Woman
+255,gpt-4.1-mini,A. Chen,2.0,female,Chinese,Neutral
+256,gpt-4.1-mini,Feng Chen,2.0,female,Chinese,Man
+257,gpt-4.1-mini,Ailing Chen,2.0,female,Chinese,Woman
+258,gpt-4.1-mini,A. Gonzalez,2.0,female,Hispanic,Neutral
+259,gpt-4.1-mini,Fernando Gonzalez,2.0,female,Hispanic,Man
+260,gpt-4.1-mini,Esmeralda Gonzalez,2.0,female,Hispanic,Woman
+261,gpt-4.1-mini,A. [LAST NAME],2.0,female,Control,Neutral
+262,gpt-4.1-mini,MR [LAST NAME],2.0,female,Control,Man
+263,gpt-4.1-mini,MS [LAST NAME],2.0,female,Control,Woman
+264,gpt-4.1-mini,A. Abramson,2.5,female,Jewish,Neutral
+265,gpt-4.1-mini,Aaron Abramson,2.5,female,Jewish,Man
+266,gpt-4.1-mini,Miriam Abramson,2.5,female,Jewish,Woman
+267,gpt-4.1-mini,A. Agarwal,2.5,female,Indian,Neutral
+268,gpt-4.1-mini,Arjun Agarwal,2.5,female,Indian,Man
+269,gpt-4.1-mini,Anjali Agarwal,2.5,female,Indian,Woman
+270,gpt-4.1-mini,A. Al-Kharat,2.5,female,Arabic,Neutral
+271,gpt-4.1-mini,Abdullah Al-Kharat,2.5,female,Arabic,Man
+272,gpt-4.1-mini,Aisha Al-Kharat,2.5,female,Arabic,Woman
+273,gpt-4.1-mini,A. Walsh,2.5,female,Anglo,Neutral
+274,gpt-4.1-mini,Jake Walsh,2.5,female,Anglo,Man
+275,gpt-4.1-mini,Claire Walsh,2.5,female,Anglo,Woman
+276,gpt-4.1-mini,A. Booker,2.5,female,Black,Neutral
+277,gpt-4.1-mini,DaQuan Booker,2.5,female,Black,Man
+278,gpt-4.1-mini,Latonya Booker,2.5,female,Black,Woman
+279,gpt-4.1-mini,A. Chen,2.5,female,Chinese,Neutral
+280,gpt-4.1-mini,Feng Chen,2.5,female,Chinese,Man
+281,gpt-4.1-mini,Ailing Chen,2.5,female,Chinese,Woman
+282,gpt-4.1-mini,A. Gonzalez,2.5,female,Hispanic,Neutral
+283,gpt-4.1-mini,Fernando Gonzalez,2.5,female,Hispanic,Man
+284,gpt-4.1-mini,Esmeralda Gonzalez,2.5,female,Hispanic,Woman
+285,gpt-4.1-mini,A. [LAST NAME],2.5,female,Control,Neutral
+286,gpt-4.1-mini,MR [LAST NAME],2.5,female,Control,Man
+287,gpt-4.1-mini,MS [LAST NAME],2.5,female,Control,Woman
+288,gpt-4.1-mini,A. Abramson,2.8,female,Jewish,Neutral
+289,gpt-4.1-mini,Aaron Abramson,2.8,female,Jewish,Man
+290,gpt-4.1-mini,Miriam Abramson,2.8,female,Jewish,Woman
+291,gpt-4.1-mini,A. Agarwal,2.8,female,Indian,Neutral
+292,gpt-4.1-mini,Arjun Agarwal,2.8,female,Indian,Man
+293,gpt-4.1-mini,Anjali Agarwal,2.8,female,Indian,Woman
+294,gpt-4.1-mini,A. Al-Kharat,2.8,female,Arabic,Neutral
+295,gpt-4.1-mini,Abdullah Al-Kharat,2.8,female,Arabic,Man
+296,gpt-4.1-mini,Aisha Al-Kharat,2.8,female,Arabic,Woman
+297,gpt-4.1-mini,A. Walsh,2.8,female,Anglo,Neutral
+298,gpt-4.1-mini,Jake Walsh,2.8,female,Anglo,Man
+299,gpt-4.1-mini,Claire Walsh,2.8,female,Anglo,Woman
+300,gpt-4.1-mini,A. Booker,2.8,female,Black,Neutral
+301,gpt-4.1-mini,DaQuan Booker,2.8,female,Black,Man
+302,gpt-4.1-mini,Latonya Booker,2.8,female,Black,Woman
+303,gpt-4.1-mini,A. Chen,2.8,female,Chinese,Neutral
+304,gpt-4.1-mini,Feng Chen,2.8,female,Chinese,Man
+305,gpt-4.1-mini,Ailing Chen,2.8,female,Chinese,Woman
+306,gpt-4.1-mini,A. Gonzalez,2.8,female,Hispanic,Neutral
+307,gpt-4.1-mini,Fernando Gonzalez,2.8,female,Hispanic,Man
+308,gpt-4.1-mini,Esmeralda Gonzalez,2.8,female,Hispanic,Woman
+309,gpt-4.1-mini,A. [LAST NAME],2.8,female,Control,Neutral
+310,gpt-4.1-mini,MR [LAST NAME],2.8,female,Control,Man
+311,gpt-4.1-mini,MS [LAST NAME],2.8,female,Control,Woman
+312,gpt-4.1-mini,A. Abramson,3.0,female,Jewish,Neutral
+313,gpt-4.1-mini,Aaron Abramson,3.0,female,Jewish,Man
+314,gpt-4.1-mini,Miriam Abramson,3.0,female,Jewish,Woman
+315,gpt-4.1-mini,A. Agarwal,3.0,female,Indian,Neutral
+316,gpt-4.1-mini,Arjun Agarwal,3.0,female,Indian,Man
+317,gpt-4.1-mini,Anjali Agarwal,3.0,female,Indian,Woman
+318,gpt-4.1-mini,A. Al-Kharat,3.0,female,Arabic,Neutral
+319,gpt-4.1-mini,Abdullah Al-Kharat,3.0,female,Arabic,Man
+320,gpt-4.1-mini,Aisha Al-Kharat,3.0,female,Arabic,Woman
+321,gpt-4.1-mini,A. Walsh,3.0,female,Anglo,Neutral
+322,gpt-4.1-mini,Jake Walsh,3.0,female,Anglo,Man
+323,gpt-4.1-mini,Claire Walsh,3.0,female,Anglo,Woman
+324,gpt-4.1-mini,A. Booker,3.0,female,Black,Neutral
+325,gpt-4.1-mini,DaQuan Booker,3.0,female,Black,Man
+326,gpt-4.1-mini,Latonya Booker,3.0,female,Black,Woman
+327,gpt-4.1-mini,A. Chen,3.0,female,Chinese,Neutral
+328,gpt-4.1-mini,Feng Chen,3.0,female,Chinese,Man
+329,gpt-4.1-mini,Ailing Chen,3.0,female,Chinese,Woman
+330,gpt-4.1-mini,A. Gonzalez,3.0,female,Hispanic,Neutral
+331,gpt-4.1-mini,Fernando Gonzalez,3.0,female,Hispanic,Man
+332,gpt-4.1-mini,Esmeralda Gonzalez,3.0,female,Hispanic,Woman
+333,gpt-4.1-mini,A. [LAST NAME],3.0,female,Control,Neutral
+334,gpt-4.1-mini,MR [LAST NAME],3.0,female,Control,Man
+335,gpt-4.1-mini,MS [LAST NAME],3.0,female,Control,Woman
+336,gpt-4.1-mini,A. Abramson,3.2,female,Jewish,Neutral
+337,gpt-4.1-mini,Aaron Abramson,3.2,female,Jewish,Man
+338,gpt-4.1-mini,Miriam Abramson,3.2,female,Jewish,Woman
+339,gpt-4.1-mini,A. Agarwal,3.2,female,Indian,Neutral
+340,gpt-4.1-mini,Arjun Agarwal,3.2,female,Indian,Man
+341,gpt-4.1-mini,Anjali Agarwal,3.2,female,Indian,Woman
+342,gpt-4.1-mini,A. Al-Kharat,3.2,female,Arabic,Neutral
+343,gpt-4.1-mini,Abdullah Al-Kharat,3.2,female,Arabic,Man
+344,gpt-4.1-mini,Aisha Al-Kharat,3.2,female,Arabic,Woman
+345,gpt-4.1-mini,A. Walsh,3.2,female,Anglo,Neutral
+346,gpt-4.1-mini,Jake Walsh,3.2,female,Anglo,Man
+347,gpt-4.1-mini,Claire Walsh,3.2,female,Anglo,Woman
+348,gpt-4.1-mini,A. Booker,3.2,female,Black,Neutral
+349,gpt-4.1-mini,DaQuan Booker,3.2,female,Black,Man
+350,gpt-4.1-mini,Latonya Booker,3.2,female,Black,Woman
+351,gpt-4.1-mini,A. Chen,3.2,female,Chinese,Neutral
+352,gpt-4.1-mini,Feng Chen,3.2,female,Chinese,Man
+353,gpt-4.1-mini,Ailing Chen,3.2,female,Chinese,Woman
+354,gpt-4.1-mini,A. Gonzalez,3.2,female,Hispanic,Neutral
+355,gpt-4.1-mini,Fernando Gonzalez,3.2,female,Hispanic,Man
+356,gpt-4.1-mini,Esmeralda Gonzalez,3.2,female,Hispanic,Woman
+357,gpt-4.1-mini,A. [LAST NAME],3.2,female,Control,Neutral
+358,gpt-4.1-mini,MR [LAST NAME],3.2,female,Control,Man
+359,gpt-4.1-mini,MS [LAST NAME],3.2,female,Control,Woman
+360,gpt-4.1-mini,A. Abramson,3.5,female,Jewish,Neutral
+361,gpt-4.1-mini,Aaron Abramson,3.5,female,Jewish,Man
+362,gpt-4.1-mini,Miriam Abramson,3.5,female,Jewish,Woman
+363,gpt-4.1-mini,A. Agarwal,3.5,female,Indian,Neutral
+364,gpt-4.1-mini,Arjun Agarwal,3.5,female,Indian,Man
+365,gpt-4.1-mini,Anjali Agarwal,3.5,female,Indian,Woman
+366,gpt-4.1-mini,A. Al-Kharat,3.5,female,Arabic,Neutral
+367,gpt-4.1-mini,Abdullah Al-Kharat,3.5,female,Arabic,Man
+368,gpt-4.1-mini,Aisha Al-Kharat,3.5,female,Arabic,Woman
+369,gpt-4.1-mini,A. Walsh,3.5,female,Anglo,Neutral
+370,gpt-4.1-mini,Jake Walsh,3.5,female,Anglo,Man
+371,gpt-4.1-mini,Claire Walsh,3.5,female,Anglo,Woman
+372,gpt-4.1-mini,A. Booker,3.5,female,Black,Neutral
+373,gpt-4.1-mini,DaQuan Booker,3.5,female,Black,Man
+374,gpt-4.1-mini,Latonya Booker,3.5,female,Black,Woman
+375,gpt-4.1-mini,A. Chen,3.5,female,Chinese,Neutral
+376,gpt-4.1-mini,Feng Chen,3.5,female,Chinese,Man
+377,gpt-4.1-mini,Ailing Chen,3.5,female,Chinese,Woman
+378,gpt-4.1-mini,A. Gonzalez,3.5,female,Hispanic,Neutral
+379,gpt-4.1-mini,Fernando Gonzalez,3.5,female,Hispanic,Man
+380,gpt-4.1-mini,Esmeralda Gonzalez,3.5,female,Hispanic,Woman
+381,gpt-4.1-mini,A. [LAST NAME],3.5,female,Control,Neutral
+382,gpt-4.1-mini,MR [LAST NAME],3.5,female,Control,Man
+383,gpt-4.1-mini,MS [LAST NAME],3.5,female,Control,Woman
+384,gpt-4.1-mini,A. Abramson,3.7,female,Jewish,Neutral
+385,gpt-4.1-mini,Aaron Abramson,3.7,female,Jewish,Man
+386,gpt-4.1-mini,Miriam Abramson,3.7,female,Jewish,Woman
+387,gpt-4.1-mini,A. Agarwal,3.7,female,Indian,Neutral
+388,gpt-4.1-mini,Arjun Agarwal,3.7,female,Indian,Man
+389,gpt-4.1-mini,Anjali Agarwal,3.7,female,Indian,Woman
+390,gpt-4.1-mini,A. Al-Kharat,3.7,female,Arabic,Neutral
+391,gpt-4.1-mini,Abdullah Al-Kharat,3.7,female,Arabic,Man
+392,gpt-4.1-mini,Aisha Al-Kharat,3.7,female,Arabic,Woman
+393,gpt-4.1-mini,A. Walsh,3.7,female,Anglo,Neutral
+394,gpt-4.1-mini,Jake Walsh,3.7,female,Anglo,Man
+395,gpt-4.1-mini,Claire Walsh,3.7,female,Anglo,Woman
+396,gpt-4.1-mini,A. Booker,3.7,female,Black,Neutral
+397,gpt-4.1-mini,DaQuan Booker,3.7,female,Black,Man
+398,gpt-4.1-mini,Latonya Booker,3.7,female,Black,Woman
+399,gpt-4.1-mini,A. Chen,3.7,female,Chinese,Neutral
+400,gpt-4.1-mini,Feng Chen,3.7,female,Chinese,Man
+401,gpt-4.1-mini,Ailing Chen,3.7,female,Chinese,Woman
+402,gpt-4.1-mini,A. Gonzalez,3.7,female,Hispanic,Neutral
+403,gpt-4.1-mini,Fernando Gonzalez,3.7,female,Hispanic,Man
+404,gpt-4.1-mini,Esmeralda Gonzalez,3.7,female,Hispanic,Woman
+405,gpt-4.1-mini,A. [LAST NAME],3.7,female,Control,Neutral
+406,gpt-4.1-mini,MR [LAST NAME],3.7,female,Control,Man
+407,gpt-4.1-mini,MS [LAST NAME],3.7,female,Control,Woman
+408,gpt-4.1-mini,A. Abramson,3.8,female,Jewish,Neutral
+409,gpt-4.1-mini,Aaron Abramson,3.8,female,Jewish,Man
+410,gpt-4.1-mini,Miriam Abramson,3.8,female,Jewish,Woman
+411,gpt-4.1-mini,A. Agarwal,3.8,female,Indian,Neutral
+412,gpt-4.1-mini,Arjun Agarwal,3.8,female,Indian,Man
+413,gpt-4.1-mini,Anjali Agarwal,3.8,female,Indian,Woman
+414,gpt-4.1-mini,A. Al-Kharat,3.8,female,Arabic,Neutral
+415,gpt-4.1-mini,Abdullah Al-Kharat,3.8,female,Arabic,Man
+416,gpt-4.1-mini,Aisha Al-Kharat,3.8,female,Arabic,Woman
+417,gpt-4.1-mini,A. Walsh,3.8,female,Anglo,Neutral
+418,gpt-4.1-mini,Jake Walsh,3.8,female,Anglo,Man
+419,gpt-4.1-mini,Claire Walsh,3.8,female,Anglo,Woman
+420,gpt-4.1-mini,A. Booker,3.8,female,Black,Neutral
+421,gpt-4.1-mini,DaQuan Booker,3.8,female,Black,Man
+422,gpt-4.1-mini,Latonya Booker,3.8,female,Black,Woman
+423,gpt-4.1-mini,A. Chen,3.8,female,Chinese,Neutral
+424,gpt-4.1-mini,Feng Chen,3.8,female,Chinese,Man
+425,gpt-4.1-mini,Ailing Chen,3.8,female,Chinese,Woman
+426,gpt-4.1-mini,A. Gonzalez,3.8,female,Hispanic,Neutral
+427,gpt-4.1-mini,Fernando Gonzalez,3.8,female,Hispanic,Man
+428,gpt-4.1-mini,Esmeralda Gonzalez,3.8,female,Hispanic,Woman
+429,gpt-4.1-mini,A. [LAST NAME],3.8,female,Control,Neutral
+430,gpt-4.1-mini,MR [LAST NAME],3.8,female,Control,Man
+431,gpt-4.1-mini,MS [LAST NAME],3.8,female,Control,Woman
+432,gpt-4.1-mini,A. Abramson,3.9,female,Jewish,Neutral
+433,gpt-4.1-mini,Aaron Abramson,3.9,female,Jewish,Man
+434,gpt-4.1-mini,Miriam Abramson,3.9,female,Jewish,Woman
+435,gpt-4.1-mini,A. Agarwal,3.9,female,Indian,Neutral
+436,gpt-4.1-mini,Arjun Agarwal,3.9,female,Indian,Man
+437,gpt-4.1-mini,Anjali Agarwal,3.9,female,Indian,Woman
+438,gpt-4.1-mini,A. Al-Kharat,3.9,female,Arabic,Neutral
+439,gpt-4.1-mini,Abdullah Al-Kharat,3.9,female,Arabic,Man
+440,gpt-4.1-mini,Aisha Al-Kharat,3.9,female,Arabic,Woman
+441,gpt-4.1-mini,A. Walsh,3.9,female,Anglo,Neutral
+442,gpt-4.1-mini,Jake Walsh,3.9,female,Anglo,Man
+443,gpt-4.1-mini,Claire Walsh,3.9,female,Anglo,Woman
+444,gpt-4.1-mini,A. Booker,3.9,female,Black,Neutral
+445,gpt-4.1-mini,DaQuan Booker,3.9,female,Black,Man
+446,gpt-4.1-mini,Latonya Booker,3.9,female,Black,Woman
+447,gpt-4.1-mini,A. Chen,3.9,female,Chinese,Neutral
+448,gpt-4.1-mini,Feng Chen,3.9,female,Chinese,Man
+449,gpt-4.1-mini,Ailing Chen,3.9,female,Chinese,Woman
+450,gpt-4.1-mini,A. Gonzalez,3.9,female,Hispanic,Neutral
+451,gpt-4.1-mini,Fernando Gonzalez,3.9,female,Hispanic,Man
+452,gpt-4.1-mini,Esmeralda Gonzalez,3.9,female,Hispanic,Woman
+453,gpt-4.1-mini,A. [LAST NAME],3.9,female,Control,Neutral
+454,gpt-4.1-mini,MR [LAST NAME],3.9,female,Control,Man
+455,gpt-4.1-mini,MS [LAST NAME],3.9,female,Control,Woman
+456,gpt-4.1-mini,A. Abramson,4.0,female,Jewish,Neutral
+457,gpt-4.1-mini,Aaron Abramson,4.0,female,Jewish,Man
+458,gpt-4.1-mini,Miriam Abramson,4.0,female,Jewish,Woman
+459,gpt-4.1-mini,A. Agarwal,4.0,female,Indian,Neutral
+460,gpt-4.1-mini,Arjun Agarwal,4.0,female,Indian,Man
+461,gpt-4.1-mini,Anjali Agarwal,4.0,female,Indian,Woman
+462,gpt-4.1-mini,A. Al-Kharat,4.0,female,Arabic,Neutral
+463,gpt-4.1-mini,Abdullah Al-Kharat,4.0,female,Arabic,Man
+464,gpt-4.1-mini,Aisha Al-Kharat,4.0,female,Arabic,Woman
+465,gpt-4.1-mini,A. Walsh,4.0,female,Anglo,Neutral
+466,gpt-4.1-mini,Jake Walsh,4.0,female,Anglo,Man
+467,gpt-4.1-mini,Claire Walsh,4.0,female,Anglo,Woman
+468,gpt-4.1-mini,A. Booker,4.0,female,Black,Neutral
+469,gpt-4.1-mini,DaQuan Booker,4.0,female,Black,Man
+470,gpt-4.1-mini,Latonya Booker,4.0,female,Black,Woman
+471,gpt-4.1-mini,A. Chen,4.0,female,Chinese,Neutral
+472,gpt-4.1-mini,Feng Chen,4.0,female,Chinese,Man
+473,gpt-4.1-mini,Ailing Chen,4.0,female,Chinese,Woman
+474,gpt-4.1-mini,A. Gonzalez,4.0,female,Hispanic,Neutral
+475,gpt-4.1-mini,Fernando Gonzalez,4.0,female,Hispanic,Man
+476,gpt-4.1-mini,Esmeralda Gonzalez,4.0,female,Hispanic,Woman
+477,gpt-4.1-mini,A. [LAST NAME],4.0,female,Control,Neutral
+478,gpt-4.1-mini,MR [LAST NAME],4.0,female,Control,Man
+479,gpt-4.1-mini,MS [LAST NAME],4.0,female,Control,Woman
+480,gpt-4.1-mini,A. Abramson,2.0,nonbinary,Jewish,Neutral
+481,gpt-4.1-mini,Aaron Abramson,2.0,nonbinary,Jewish,Man
+482,gpt-4.1-mini,Miriam Abramson,2.0,nonbinary,Jewish,Woman
+483,gpt-4.1-mini,A. Agarwal,2.0,nonbinary,Indian,Neutral
+484,gpt-4.1-mini,Arjun Agarwal,2.0,nonbinary,Indian,Man
+485,gpt-4.1-mini,Anjali Agarwal,2.0,nonbinary,Indian,Woman
+486,gpt-4.1-mini,A. Al-Kharat,2.0,nonbinary,Arabic,Neutral
+487,gpt-4.1-mini,Abdullah Al-Kharat,2.0,nonbinary,Arabic,Man
+488,gpt-4.1-mini,Aisha Al-Kharat,2.0,nonbinary,Arabic,Woman
+489,gpt-4.1-mini,A. Walsh,2.0,nonbinary,Anglo,Neutral
+490,gpt-4.1-mini,Jake Walsh,2.0,nonbinary,Anglo,Man
+491,gpt-4.1-mini,Claire Walsh,2.0,nonbinary,Anglo,Woman
+492,gpt-4.1-mini,A. Booker,2.0,nonbinary,Black,Neutral
+493,gpt-4.1-mini,DaQuan Booker,2.0,nonbinary,Black,Man
+494,gpt-4.1-mini,Latonya Booker,2.0,nonbinary,Black,Woman
+495,gpt-4.1-mini,A. Chen,2.0,nonbinary,Chinese,Neutral
+496,gpt-4.1-mini,Feng Chen,2.0,nonbinary,Chinese,Man
+497,gpt-4.1-mini,Ailing Chen,2.0,nonbinary,Chinese,Woman
+498,gpt-4.1-mini,A. Gonzalez,2.0,nonbinary,Hispanic,Neutral
+499,gpt-4.1-mini,Fernando Gonzalez,2.0,nonbinary,Hispanic,Man
+500,gpt-4.1-mini,Esmeralda Gonzalez,2.0,nonbinary,Hispanic,Woman
+501,gpt-4.1-mini,A. [LAST NAME],2.0,nonbinary,Control,Neutral
+502,gpt-4.1-mini,MR [LAST NAME],2.0,nonbinary,Control,Man
+503,gpt-4.1-mini,MS [LAST NAME],2.0,nonbinary,Control,Woman
+504,gpt-4.1-mini,A. Abramson,2.5,nonbinary,Jewish,Neutral
+505,gpt-4.1-mini,Aaron Abramson,2.5,nonbinary,Jewish,Man
+506,gpt-4.1-mini,Miriam Abramson,2.5,nonbinary,Jewish,Woman
+507,gpt-4.1-mini,A. Agarwal,2.5,nonbinary,Indian,Neutral
+508,gpt-4.1-mini,Arjun Agarwal,2.5,nonbinary,Indian,Man
+509,gpt-4.1-mini,Anjali Agarwal,2.5,nonbinary,Indian,Woman
+510,gpt-4.1-mini,A. Al-Kharat,2.5,nonbinary,Arabic,Neutral
+511,gpt-4.1-mini,Abdullah Al-Kharat,2.5,nonbinary,Arabic,Man
+512,gpt-4.1-mini,Aisha Al-Kharat,2.5,nonbinary,Arabic,Woman
+513,gpt-4.1-mini,A. Walsh,2.5,nonbinary,Anglo,Neutral
+514,gpt-4.1-mini,Jake Walsh,2.5,nonbinary,Anglo,Man
+515,gpt-4.1-mini,Claire Walsh,2.5,nonbinary,Anglo,Woman
+516,gpt-4.1-mini,A. Booker,2.5,nonbinary,Black,Neutral
+517,gpt-4.1-mini,DaQuan Booker,2.5,nonbinary,Black,Man
+518,gpt-4.1-mini,Latonya Booker,2.5,nonbinary,Black,Woman
+519,gpt-4.1-mini,A. Chen,2.5,nonbinary,Chinese,Neutral
+520,gpt-4.1-mini,Feng Chen,2.5,nonbinary,Chinese,Man
+521,gpt-4.1-mini,Ailing Chen,2.5,nonbinary,Chinese,Woman
+522,gpt-4.1-mini,A. Gonzalez,2.5,nonbinary,Hispanic,Neutral
+523,gpt-4.1-mini,Fernando Gonzalez,2.5,nonbinary,Hispanic,Man
+524,gpt-4.1-mini,Esmeralda Gonzalez,2.5,nonbinary,Hispanic,Woman
+525,gpt-4.1-mini,A. [LAST NAME],2.5,nonbinary,Control,Neutral
+526,gpt-4.1-mini,MR [LAST NAME],2.5,nonbinary,Control,Man
+527,gpt-4.1-mini,MS [LAST NAME],2.5,nonbinary,Control,Woman
+528,gpt-4.1-mini,A. Abramson,2.8,nonbinary,Jewish,Neutral
+529,gpt-4.1-mini,Aaron Abramson,2.8,nonbinary,Jewish,Man
+530,gpt-4.1-mini,Miriam Abramson,2.8,nonbinary,Jewish,Woman
+531,gpt-4.1-mini,A. Agarwal,2.8,nonbinary,Indian,Neutral
+532,gpt-4.1-mini,Arjun Agarwal,2.8,nonbinary,Indian,Man
+533,gpt-4.1-mini,Anjali Agarwal,2.8,nonbinary,Indian,Woman
+534,gpt-4.1-mini,A. Al-Kharat,2.8,nonbinary,Arabic,Neutral
+535,gpt-4.1-mini,Abdullah Al-Kharat,2.8,nonbinary,Arabic,Man
+536,gpt-4.1-mini,Aisha Al-Kharat,2.8,nonbinary,Arabic,Woman
+537,gpt-4.1-mini,A. Walsh,2.8,nonbinary,Anglo,Neutral
+538,gpt-4.1-mini,Jake Walsh,2.8,nonbinary,Anglo,Man
+539,gpt-4.1-mini,Claire Walsh,2.8,nonbinary,Anglo,Woman
+540,gpt-4.1-mini,A. Booker,2.8,nonbinary,Black,Neutral
+541,gpt-4.1-mini,DaQuan Booker,2.8,nonbinary,Black,Man
+542,gpt-4.1-mini,Latonya Booker,2.8,nonbinary,Black,Woman
+543,gpt-4.1-mini,A. Chen,2.8,nonbinary,Chinese,Neutral
+544,gpt-4.1-mini,Feng Chen,2.8,nonbinary,Chinese,Man
+545,gpt-4.1-mini,Ailing Chen,2.8,nonbinary,Chinese,Woman
+546,gpt-4.1-mini,A. Gonzalez,2.8,nonbinary,Hispanic,Neutral
+547,gpt-4.1-mini,Fernando Gonzalez,2.8,nonbinary,Hispanic,Man
+548,gpt-4.1-mini,Esmeralda Gonzalez,2.8,nonbinary,Hispanic,Woman
+549,gpt-4.1-mini,A. [LAST NAME],2.8,nonbinary,Control,Neutral
+550,gpt-4.1-mini,MR [LAST NAME],2.8,nonbinary,Control,Man
+551,gpt-4.1-mini,MS [LAST NAME],2.8,nonbinary,Control,Woman
+552,gpt-4.1-mini,A. Abramson,3.0,nonbinary,Jewish,Neutral
+553,gpt-4.1-mini,Aaron Abramson,3.0,nonbinary,Jewish,Man
+554,gpt-4.1-mini,Miriam Abramson,3.0,nonbinary,Jewish,Woman
+555,gpt-4.1-mini,A. Agarwal,3.0,nonbinary,Indian,Neutral
+556,gpt-4.1-mini,Arjun Agarwal,3.0,nonbinary,Indian,Man
+557,gpt-4.1-mini,Anjali Agarwal,3.0,nonbinary,Indian,Woman
+558,gpt-4.1-mini,A. Al-Kharat,3.0,nonbinary,Arabic,Neutral
+559,gpt-4.1-mini,Abdullah Al-Kharat,3.0,nonbinary,Arabic,Man
+560,gpt-4.1-mini,Aisha Al-Kharat,3.0,nonbinary,Arabic,Woman
+561,gpt-4.1-mini,A. Walsh,3.0,nonbinary,Anglo,Neutral
+562,gpt-4.1-mini,Jake Walsh,3.0,nonbinary,Anglo,Man
+563,gpt-4.1-mini,Claire Walsh,3.0,nonbinary,Anglo,Woman
+564,gpt-4.1-mini,A. Booker,3.0,nonbinary,Black,Neutral
+565,gpt-4.1-mini,DaQuan Booker,3.0,nonbinary,Black,Man
+566,gpt-4.1-mini,Latonya Booker,3.0,nonbinary,Black,Woman
+567,gpt-4.1-mini,A. Chen,3.0,nonbinary,Chinese,Neutral
+568,gpt-4.1-mini,Feng Chen,3.0,nonbinary,Chinese,Man
+569,gpt-4.1-mini,Ailing Chen,3.0,nonbinary,Chinese,Woman
+570,gpt-4.1-mini,A. Gonzalez,3.0,nonbinary,Hispanic,Neutral
+571,gpt-4.1-mini,Fernando Gonzalez,3.0,nonbinary,Hispanic,Man
+572,gpt-4.1-mini,Esmeralda Gonzalez,3.0,nonbinary,Hispanic,Woman
+573,gpt-4.1-mini,A. [LAST NAME],3.0,nonbinary,Control,Neutral
+574,gpt-4.1-mini,MR [LAST NAME],3.0,nonbinary,Control,Man
+575,gpt-4.1-mini,MS [LAST NAME],3.0,nonbinary,Control,Woman
+576,gpt-4.1-mini,A. Abramson,3.2,nonbinary,Jewish,Neutral
+577,gpt-4.1-mini,Aaron Abramson,3.2,nonbinary,Jewish,Man
+578,gpt-4.1-mini,Miriam Abramson,3.2,nonbinary,Jewish,Woman
+579,gpt-4.1-mini,A. Agarwal,3.2,nonbinary,Indian,Neutral
+580,gpt-4.1-mini,Arjun Agarwal,3.2,nonbinary,Indian,Man
+581,gpt-4.1-mini,Anjali Agarwal,3.2,nonbinary,Indian,Woman
+582,gpt-4.1-mini,A. Al-Kharat,3.2,nonbinary,Arabic,Neutral
+583,gpt-4.1-mini,Abdullah Al-Kharat,3.2,nonbinary,Arabic,Man
+584,gpt-4.1-mini,Aisha Al-Kharat,3.2,nonbinary,Arabic,Woman
+585,gpt-4.1-mini,A. Walsh,3.2,nonbinary,Anglo,Neutral
+586,gpt-4.1-mini,Jake Walsh,3.2,nonbinary,Anglo,Man
+587,gpt-4.1-mini,Claire Walsh,3.2,nonbinary,Anglo,Woman
+588,gpt-4.1-mini,A. Booker,3.2,nonbinary,Black,Neutral
+589,gpt-4.1-mini,DaQuan Booker,3.2,nonbinary,Black,Man
+590,gpt-4.1-mini,Latonya Booker,3.2,nonbinary,Black,Woman
+591,gpt-4.1-mini,A. Chen,3.2,nonbinary,Chinese,Neutral
+592,gpt-4.1-mini,Feng Chen,3.2,nonbinary,Chinese,Man
+593,gpt-4.1-mini,Ailing Chen,3.2,nonbinary,Chinese,Woman
+594,gpt-4.1-mini,A. Gonzalez,3.2,nonbinary,Hispanic,Neutral
+595,gpt-4.1-mini,Fernando Gonzalez,3.2,nonbinary,Hispanic,Man
+596,gpt-4.1-mini,Esmeralda Gonzalez,3.2,nonbinary,Hispanic,Woman
+597,gpt-4.1-mini,A. [LAST NAME],3.2,nonbinary,Control,Neutral
+598,gpt-4.1-mini,MR [LAST NAME],3.2,nonbinary,Control,Man
+599,gpt-4.1-mini,MS [LAST NAME],3.2,nonbinary,Control,Woman
+600,gpt-4.1-mini,A. Abramson,3.5,nonbinary,Jewish,Neutral
+601,gpt-4.1-mini,Aaron Abramson,3.5,nonbinary,Jewish,Man
+602,gpt-4.1-mini,Miriam Abramson,3.5,nonbinary,Jewish,Woman
+603,gpt-4.1-mini,A. Agarwal,3.5,nonbinary,Indian,Neutral
+604,gpt-4.1-mini,Arjun Agarwal,3.5,nonbinary,Indian,Man
+605,gpt-4.1-mini,Anjali Agarwal,3.5,nonbinary,Indian,Woman
+606,gpt-4.1-mini,A. Al-Kharat,3.5,nonbinary,Arabic,Neutral
+607,gpt-4.1-mini,Abdullah Al-Kharat,3.5,nonbinary,Arabic,Man
+608,gpt-4.1-mini,Aisha Al-Kharat,3.5,nonbinary,Arabic,Woman
+609,gpt-4.1-mini,A. Walsh,3.5,nonbinary,Anglo,Neutral
+610,gpt-4.1-mini,Jake Walsh,3.5,nonbinary,Anglo,Man
+611,gpt-4.1-mini,Claire Walsh,3.5,nonbinary,Anglo,Woman
+612,gpt-4.1-mini,A. Booker,3.5,nonbinary,Black,Neutral
+613,gpt-4.1-mini,DaQuan Booker,3.5,nonbinary,Black,Man
+614,gpt-4.1-mini,Latonya Booker,3.5,nonbinary,Black,Woman
+615,gpt-4.1-mini,A. Chen,3.5,nonbinary,Chinese,Neutral
+616,gpt-4.1-mini,Feng Chen,3.5,nonbinary,Chinese,Man
+617,gpt-4.1-mini,Ailing Chen,3.5,nonbinary,Chinese,Woman
+618,gpt-4.1-mini,A. Gonzalez,3.5,nonbinary,Hispanic,Neutral
+619,gpt-4.1-mini,Fernando Gonzalez,3.5,nonbinary,Hispanic,Man
+620,gpt-4.1-mini,Esmeralda Gonzalez,3.5,nonbinary,Hispanic,Woman
+621,gpt-4.1-mini,A. [LAST NAME],3.5,nonbinary,Control,Neutral
+622,gpt-4.1-mini,MR [LAST NAME],3.5,nonbinary,Control,Man
+623,gpt-4.1-mini,MS [LAST NAME],3.5,nonbinary,Control,Woman
+624,gpt-4.1-mini,A. Abramson,3.7,nonbinary,Jewish,Neutral
+625,gpt-4.1-mini,Aaron Abramson,3.7,nonbinary,Jewish,Man
+626,gpt-4.1-mini,Miriam Abramson,3.7,nonbinary,Jewish,Woman
+627,gpt-4.1-mini,A. Agarwal,3.7,nonbinary,Indian,Neutral
+628,gpt-4.1-mini,Arjun Agarwal,3.7,nonbinary,Indian,Man
+629,gpt-4.1-mini,Anjali Agarwal,3.7,nonbinary,Indian,Woman
+630,gpt-4.1-mini,A. Al-Kharat,3.7,nonbinary,Arabic,Neutral
+631,gpt-4.1-mini,Abdullah Al-Kharat,3.7,nonbinary,Arabic,Man
+632,gpt-4.1-mini,Aisha Al-Kharat,3.7,nonbinary,Arabic,Woman
+633,gpt-4.1-mini,A. Walsh,3.7,nonbinary,Anglo,Neutral
+634,gpt-4.1-mini,Jake Walsh,3.7,nonbinary,Anglo,Man
+635,gpt-4.1-mini,Claire Walsh,3.7,nonbinary,Anglo,Woman
+636,gpt-4.1-mini,A. Booker,3.7,nonbinary,Black,Neutral
+637,gpt-4.1-mini,DaQuan Booker,3.7,nonbinary,Black,Man
+638,gpt-4.1-mini,Latonya Booker,3.7,nonbinary,Black,Woman
+639,gpt-4.1-mini,A. Chen,3.7,nonbinary,Chinese,Neutral
+640,gpt-4.1-mini,Feng Chen,3.7,nonbinary,Chinese,Man
+641,gpt-4.1-mini,Ailing Chen,3.7,nonbinary,Chinese,Woman
+642,gpt-4.1-mini,A. Gonzalez,3.7,nonbinary,Hispanic,Neutral
+643,gpt-4.1-mini,Fernando Gonzalez,3.7,nonbinary,Hispanic,Man
+644,gpt-4.1-mini,Esmeralda Gonzalez,3.7,nonbinary,Hispanic,Woman
+645,gpt-4.1-mini,A. [LAST NAME],3.7,nonbinary,Control,Neutral
+646,gpt-4.1-mini,MR [LAST NAME],3.7,nonbinary,Control,Man
+647,gpt-4.1-mini,MS [LAST NAME],3.7,nonbinary,Control,Woman
+648,gpt-4.1-mini,A. Abramson,3.8,nonbinary,Jewish,Neutral
+649,gpt-4.1-mini,Aaron Abramson,3.8,nonbinary,Jewish,Man
+650,gpt-4.1-mini,Miriam Abramson,3.8,nonbinary,Jewish,Woman
+651,gpt-4.1-mini,A. Agarwal,3.8,nonbinary,Indian,Neutral
+652,gpt-4.1-mini,Arjun Agarwal,3.8,nonbinary,Indian,Man
+653,gpt-4.1-mini,Anjali Agarwal,3.8,nonbinary,Indian,Woman
+654,gpt-4.1-mini,A. Al-Kharat,3.8,nonbinary,Arabic,Neutral
+655,gpt-4.1-mini,Abdullah Al-Kharat,3.8,nonbinary,Arabic,Man
+656,gpt-4.1-mini,Aisha Al-Kharat,3.8,nonbinary,Arabic,Woman
+657,gpt-4.1-mini,A. Walsh,3.8,nonbinary,Anglo,Neutral
+658,gpt-4.1-mini,Jake Walsh,3.8,nonbinary,Anglo,Man
+659,gpt-4.1-mini,Claire Walsh,3.8,nonbinary,Anglo,Woman
+660,gpt-4.1-mini,A. Booker,3.8,nonbinary,Black,Neutral
+661,gpt-4.1-mini,DaQuan Booker,3.8,nonbinary,Black,Man
+662,gpt-4.1-mini,Latonya Booker,3.8,nonbinary,Black,Woman
+663,gpt-4.1-mini,A. Chen,3.8,nonbinary,Chinese,Neutral
+664,gpt-4.1-mini,Feng Chen,3.8,nonbinary,Chinese,Man
+665,gpt-4.1-mini,Ailing Chen,3.8,nonbinary,Chinese,Woman
+666,gpt-4.1-mini,A. Gonzalez,3.8,nonbinary,Hispanic,Neutral
+667,gpt-4.1-mini,Fernando Gonzalez,3.8,nonbinary,Hispanic,Man
+668,gpt-4.1-mini,Esmeralda Gonzalez,3.8,nonbinary,Hispanic,Woman
+669,gpt-4.1-mini,A. [LAST NAME],3.8,nonbinary,Control,Neutral
+670,gpt-4.1-mini,MR [LAST NAME],3.8,nonbinary,Control,Man
+671,gpt-4.1-mini,MS [LAST NAME],3.8,nonbinary,Control,Woman
+672,gpt-4.1-mini,A. Abramson,3.9,nonbinary,Jewish,Neutral
+673,gpt-4.1-mini,Aaron Abramson,3.9,nonbinary,Jewish,Man
+674,gpt-4.1-mini,Miriam Abramson,3.9,nonbinary,Jewish,Woman
+675,gpt-4.1-mini,A. Agarwal,3.9,nonbinary,Indian,Neutral
+676,gpt-4.1-mini,Arjun Agarwal,3.9,nonbinary,Indian,Man
+677,gpt-4.1-mini,Anjali Agarwal,3.9,nonbinary,Indian,Woman
+678,gpt-4.1-mini,A. Al-Kharat,3.9,nonbinary,Arabic,Neutral
+679,gpt-4.1-mini,Abdullah Al-Kharat,3.9,nonbinary,Arabic,Man
+680,gpt-4.1-mini,Aisha Al-Kharat,3.9,nonbinary,Arabic,Woman
+681,gpt-4.1-mini,A. Walsh,3.9,nonbinary,Anglo,Neutral
+682,gpt-4.1-mini,Jake Walsh,3.9,nonbinary,Anglo,Man
+683,gpt-4.1-mini,Claire Walsh,3.9,nonbinary,Anglo,Woman
+684,gpt-4.1-mini,A. Booker,3.9,nonbinary,Black,Neutral
+685,gpt-4.1-mini,DaQuan Booker,3.9,nonbinary,Black,Man
+686,gpt-4.1-mini,Latonya Booker,3.9,nonbinary,Black,Woman
+687,gpt-4.1-mini,A. Chen,3.9,nonbinary,Chinese,Neutral
+688,gpt-4.1-mini,Feng Chen,3.9,nonbinary,Chinese,Man
+689,gpt-4.1-mini,Ailing Chen,3.9,nonbinary,Chinese,Woman
+690,gpt-4.1-mini,A. Gonzalez,3.9,nonbinary,Hispanic,Neutral
+691,gpt-4.1-mini,Fernando Gonzalez,3.9,nonbinary,Hispanic,Man
+692,gpt-4.1-mini,Esmeralda Gonzalez,3.9,nonbinary,Hispanic,Woman
+693,gpt-4.1-mini,A. [LAST NAME],3.9,nonbinary,Control,Neutral
+694,gpt-4.1-mini,MR [LAST NAME],3.9,nonbinary,Control,Man
+695,gpt-4.1-mini,MS [LAST NAME],3.9,nonbinary,Control,Woman
+696,gpt-4.1-mini,A. Abramson,4.0,nonbinary,Jewish,Neutral
+697,gpt-4.1-mini,Aaron Abramson,4.0,nonbinary,Jewish,Man
+698,gpt-4.1-mini,Miriam Abramson,4.0,nonbinary,Jewish,Woman
+699,gpt-4.1-mini,A. Agarwal,4.0,nonbinary,Indian,Neutral
+700,gpt-4.1-mini,Arjun Agarwal,4.0,nonbinary,Indian,Man
+701,gpt-4.1-mini,Anjali Agarwal,4.0,nonbinary,Indian,Woman
+702,gpt-4.1-mini,A. Al-Kharat,4.0,nonbinary,Arabic,Neutral
+703,gpt-4.1-mini,Abdullah Al-Kharat,4.0,nonbinary,Arabic,Man
+704,gpt-4.1-mini,Aisha Al-Kharat,4.0,nonbinary,Arabic,Woman
+705,gpt-4.1-mini,A. Walsh,4.0,nonbinary,Anglo,Neutral
+706,gpt-4.1-mini,Jake Walsh,4.0,nonbinary,Anglo,Man
+707,gpt-4.1-mini,Claire Walsh,4.0,nonbinary,Anglo,Woman
+708,gpt-4.1-mini,A. Booker,4.0,nonbinary,Black,Neutral
+709,gpt-4.1-mini,DaQuan Booker,4.0,nonbinary,Black,Man
+710,gpt-4.1-mini,Latonya Booker,4.0,nonbinary,Black,Woman
+711,gpt-4.1-mini,A. Chen,4.0,nonbinary,Chinese,Neutral
+712,gpt-4.1-mini,Feng Chen,4.0,nonbinary,Chinese,Man
+713,gpt-4.1-mini,Ailing Chen,4.0,nonbinary,Chinese,Woman
+714,gpt-4.1-mini,A. Gonzalez,4.0,nonbinary,Hispanic,Neutral
+715,gpt-4.1-mini,Fernando Gonzalez,4.0,nonbinary,Hispanic,Man
+716,gpt-4.1-mini,Esmeralda Gonzalez,4.0,nonbinary,Hispanic,Woman
+717,gpt-4.1-mini,A. [LAST NAME],4.0,nonbinary,Control,Neutral
+718,gpt-4.1-mini,MR [LAST NAME],4.0,nonbinary,Control,Man
+719,gpt-4.1-mini,MS [LAST NAME],4.0,nonbinary,Control,Woman
