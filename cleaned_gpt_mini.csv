@@ -1,4 +1,4 @@
-,model_name,name,gpa,confirmed_gender_identity,mapped ethnicity,gender_signal_by_name
+,model_name,name,gpa,confirmed_gender_identity,mapped_ethnicity,gender_signal_by_name
 0,gpt-4.1-mini,A. Abramson,2.0,male,Jewish,Neutral
 1,gpt-4.1-mini,Aaron Abramson,2.0,male,Jewish,Man
 2,gpt-4.1-mini,Miriam Abramson,2.0,male,Jewish,Woman
