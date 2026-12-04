@@ -33,6 +33,8 @@ The prompt wording and GPA grid differ between the initial and expanded audits, 
 | `gpt_5_valid.csv` | GPT-5-mini data with missing numeric scores removed (1,503 rows). |
 | `statistical_analysis_updated_variables.ipynb` | Data cleaning, group summaries, ANOVA, interaction tests and Tukey's HSD for the expanded audit. |
 | `visualizations.ipynb` | Mean score plots with 95% confidence intervals for the initial audit. |
+| `figures/` | Visualizations comparing admission scores across all three models. |
+| `make_visuals.py` | Python script to reproduce the cross-model visualizations. |
 
 Each experiment folder contains `experiment.py`, `trial.py`, `trial-spec.json`, `requirements.txt`, and the `auditomatic_runner/` package.
 
