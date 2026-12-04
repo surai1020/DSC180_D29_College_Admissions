@@ -122,6 +122,21 @@ To analyze newly collected expanded results, back up the root `results.csv` and 
 
 The original GPT-4.1-mini cleaned CSV is provided. A separate automated cleaning notebook for that initial run is not included in this snapshot.
 
+## Cross-Model Visualizations
+
+The `figures/` folder contains five visualizations comparing
+GPT-4.1-mini, GPT-4o-mini and GPT-5-mini.
+
+To reproduce these visualizations, run the following command
+from the repository root:
+
+```bash
+python make_visuals.py
+```
+
+The comparisons use 715 matched student profiles with valid
+scores across all three models.
+
 ## Limitations
 
 - The profiles are synthetic and contain limited academic information.
@@ -134,7 +149,7 @@ The original GPT-4.1-mini cleaned CSV is provided. A separate automated cleaning
 Each team member contributed a relatively equal amount of work. Our estimated contributions are:
 
 - **Sumedha (34%):** Statistical analysis, methods, literature review and results.
-- **Vanshika (33%):** Project brainstorming and experimental design, wrote the abstract, introduction, and interview discussion, updated the README, and developed the Q2 project plan.
+- **Vanshika (33%):** Project brainstorming and experimental design, wrote the abstract, introduction, and interview discussion, updated the README, made visualizations and developed the Q2 project plan.
 - **Nayana (33%):** Visualizations, discussion, conclusion and hypothesis formulation.
 
 The API experiment scripts were generated using Auditomatic.
