@@ -23,18 +23,21 @@ The prompt wording and GPA grid differ between the initial and expanded audits, 
 
 | File or folder | Description |
 |---|---|
-| `College Admissions_GPT_MINI_Script/` | Auditomatic export for the initial GPT-4.1-mini experiment. |
-| `College_admissions:with different gpt models/` | Auditomatic export for the expanded GPT-4o-mini and GPT-5-mini experiment. |
-| `results.csv` | Raw expanded audit results (3,024 rows). |
-| `results.jsonl` | Full expanded audit response records. |
-| `gpt_4.1_mini.csv` | Cleaned initial audit data (720 rows). |
-| `gpt_4o_mini.csv` | Cleaned GPT-4o-mini data (1,512 rows). |
-| `gpt_5_mini.csv` | GPT-5-mini data including nine missing numeric scores (1,512 rows). |
-| `gpt_5_valid.csv` | GPT-5-mini data with missing numeric scores removed (1,503 rows). |
-| `statistical_analysis_updated_variables.ipynb` | Data cleaning, group summaries, ANOVA, interaction tests and Tukey's HSD for the expanded audit. |
-| `visualizations.ipynb` | Mean score plots with 95% confidence intervals for the initial audit. |
+| `data_collector_initial_study_gpt4.1_study/` | Auditomatic experiment code, configuration, and runner for the initial GPT-4.1-mini study. |
+| `data_collector_additional_study_gpt5_gpt4o/` | Auditomatic experiment code, configuration, and runner for the expanded GPT-4o-mini and GPT-5-mini study. |
+| `raw_csvs/results_initial_study.csv` | Raw initial audit results (720 rows). |
+| `raw_csvs/results_additional_study.csv` | Raw expanded audit results (3,024 rows). |
+| `raw_jsons/` | Full JSON and JSONL response records for both the initial and additional studies (`results_initial_study.json[l]`, `results_additional_study.json[l]`). |
+| `cleaned_csvs/gpt_4.1_mini.csv` | Cleaned initial audit data (720 rows). |
+| `cleaned_csvs/gpt_4o_mini.csv` | Cleaned GPT-4o-mini data (1,512 rows). |
+| `cleaned_csvs/gpt_5_mini.csv` | GPT-5-mini data including nine missing numeric scores (1,512 rows). |
+| `cleaned_csvs/gpt_5_valid.csv` | GPT-5-mini data with missing numeric scores removed (1,503 rows). |
+| `statistical_analysis/initial_study_analysis.ipynb` | Data analysis and statistical tests for the initial GPT-4.1-mini study. |
+| `statistical_analysis/additional_study_analysis.ipynb` | Data analysis and statistical tests for the additional GPT-4o-mini and GPT-5-mini studies. |
 | `figures/` | Visualizations comparing admission scores across all three models. |
-| `make_visuals.py` | Python script to reproduce the cross-model visualizations. |
+| `make_comprehensive_visualizations.py` | Python script that generates visualizations combining analysis across all three models. | 
+| `initial_study_visualizations.ipynb` | Python notebook that generates ethnicity and gender means for the initial study. | 
+| `README.md` | Project overview and repository documentation. |
 
 Each experiment folder contains `experiment.py`, `trial.py`, `trial-spec.json`, `requirements.txt`, and the `auditomatic_runner/` package.
 
@@ -74,11 +77,11 @@ No API key or paid API calls are needed to analyze the saved results.
    jupyter notebook
    ```
 
-2. Open `statistical_analysis_updated_variables.ipynb` and run all cells. It reads `results.csv` and regenerates the cleaned GPT-4o-mini and GPT-5-mini CSV files.
+2. Open the `statistical_analysis` folder and run all cells for `initial_study_analysis.ipynb` and `additional_study_analysis.ipynb`. They read from `results_initial_study.csv` and `results_additional_study.csv` from the `raw_csvs` folder respectively, and regenerate the cleaned GPT-4.1-mini, GPT-4o-mini and GPT-5-mini CSV files.
 
-3. Open `visualizations.ipynb`. In the first data-loading cell, replace `cleaned_gpt_mini.csv` with `gpt_4.1_mini.csv` (the current repository filename). Keep `index_col=0` and the existing column-renaming line.
+3. Open `visualizations_initial_study.ipynb` from the `figures` folder. Keep `index_col=0` and the existing column-renaming line.
 
-4. Run all visualization cells to generate `gender_means.png` and `ethnicity_means.png`.
+4. Run all visualization cells to generate `06_ethnicity_means_initial_study.png` and `07_gender_means_initial_study.png`.
 
 The expanded analysis converts responses to numeric scores and excludes missing numeric GPT-5-mini scores from its valid-score analysis. A missing numeric score is not necessarily a refusal.
 
@@ -99,7 +102,7 @@ export OPENAI_API_KEY="your-api-key"
 From the repository root:
 
 ```bash
-cd "College Admissions_GPT_MINI_Script"
+cd "data_collector_initial_study_gpt4.1_study"
 python experiment.py --concurrent 2 --rate-limit 1.0
 cd ..
 ```
@@ -109,18 +112,17 @@ cd ..
 From the repository root:
 
 ```bash
-cd "College_admissions:with different gpt models"
+cd "data_collector_additional_study_gpt5_gpt4o"
 python experiment.py --concurrent 2 --rate-limit 1.0
 cd ..
 ```
 
 The runner uses the Python standard library. The experiment folders also provide optional requirements for progress bars and Parquet export.
 
-Each run writes `results.jsonl` and `results.csv` inside its experiment folder. Use `--resume` to continue an interrupted run with an existing record. To start a fresh run, move the previous record aside first.
+Each run writes `results_initial_study.csv` or `results_additional_study.csv`, `results_initial_study.json` or `results_additional_study.json` and `results_initial_study.jsonl` or `results_additional_study.jsonl`  depending on the data collector. Use `--resume` to continue an interrupted run with an existing record. To start a fresh run, move the previous record aside first.
 
-To analyze newly collected expanded results, back up the root `results.csv` and replace it with the newly generated expanded audit CSV before running the statistical notebook.
+To analyze newly collected expanded results, simply re-run the statistical analysis notebooks after re-running the data collectors.
 
-The original GPT-4.1-mini cleaned CSV is provided. A separate automated cleaning notebook for that initial run is not included in this snapshot.
 
 ## Cross-Model Visualizations
 
@@ -131,7 +133,7 @@ To reproduce these visualizations, run the following command
 from the repository root:
 
 ```bash
-python make_visuals.py
+python make_comprehensive_visuals.py
 ```
 
 The comparisons use 715 matched student profiles with valid

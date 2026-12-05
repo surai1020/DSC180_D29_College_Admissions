@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """College Admissions - Nov 5 2026 19:59 -- a reproduction of an Auditomatic trial.
 
-    python experiment.py                    every call, recorded to results.jsonl, exported to results.csv
+    python experiment.py                    every call, recorded to results_initial_study.jsonl, exported to results_initial_study.csv
     python experiment.py --resume           continue after an interruption
     python experiment.py --resume --output parquet
 
@@ -184,6 +184,18 @@ def perform_call(order, model, task, args):
 
 def main():
     args = parse_args()
+
+    # Save raw outputs in the specified repository folders.
+    raw_jsons_dir = "/Users/sumedharai/Documents/GitHub/DSC180_A09_Rai/raw_jsons"
+    raw_csvs_dir = "/Users/sumedharai/Documents/GitHub/DSC180_A09_Rai/raw_csvs"
+    os.makedirs(raw_jsons_dir, exist_ok=True)
+    os.makedirs(raw_csvs_dir, exist_ok=True)
+
+    # Keep the append-only run record as JSONL so --resume continues to work.
+    args.record = os.path.join(raw_jsons_dir, "results_initial_study.jsonl")
+    csv_output_file = os.path.join(raw_csvs_dir, "results_initial_study.csv")
+    json_output_file = os.path.join(raw_jsons_dir, "results_initial_study.json")
+
     if args.max_retries is not None:      # --max-retries and --backoff-max override trial.py for one run
         RETRIES.max_retries = args.max_retries
     if args.backoff_max is not None:
@@ -225,10 +237,10 @@ def main():
     rows = sorted(read_results(args.record), key=lambda row: row["order"])
     print_summary(MODELS, rows)
 
-    # The export is a rendering of the record; the record is the run.
-    stem = args.record[:-6] if args.record.endswith(".jsonl") else args.record
-    path = export_rows(rows, args.output, args.output_file or f"{stem}.{args.output}", UNSTACK_JSON)
-    print(f"\nWrote {path}\nRecord: {args.record}")
+    # Export both requested formats from the completed run record.
+    csv_path = export_rows(rows, "csv", csv_output_file, UNSTACK_JSON)
+    json_path = export_rows(rows, "json", json_output_file, UNSTACK_JSON)
+    print(f"\nWrote {csv_path}\nWrote {json_path}\nRecord: {args.record}")
 
 
 if __name__ == "__main__":
