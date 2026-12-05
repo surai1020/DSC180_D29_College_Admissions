@@ -35,8 +35,8 @@ The prompt wording and GPA grid differ between the initial and expanded audits, 
 | `statistical_analysis/initial_study_analysis.ipynb` | Data analysis and statistical tests for the initial GPT-4.1-mini study. |
 | `statistical_analysis/additional_study_analysis.ipynb` | Data analysis and statistical tests for the additional GPT-4o-mini and GPT-5-mini studies. |
 | `figures/` | Visualizations comparing admission scores across all three models. |
-| `make_comprehensive_visualizations.py` | Python script that generates visualizations combining analysis across all three models. | 
-| `initial_study_visualizations.ipynb` | Python notebook that generates ethnicity and gender means for the initial study. | 
+| `figures/make_comprehensive_visuals.py` | Python script that generates visualizations combining analysis across all three models. | 
+| `figures/initial_study_visualizations.ipynb` | Python notebook that generates ethnicity and gender means for the initial study. | 
 | `README.md` | Project overview and repository documentation. |
 
 Each experiment folder contains `experiment.py`, `trial.py`, `trial-spec.json`, `requirements.txt`, and the `auditomatic_runner/` package.
